@@ -1,6 +1,6 @@
 # iRobot for Android
 
-[scrcpy](https://github.com/Genymobile/scrcpy)  rewrite using C++ and CMake and use vcpkg for C++ package management
+[scrcpy](https://github.com/Genymobile/scrcpy)  rewrite using C++ and CMake and use [vcpkg](https://github.com/microsoft/vcpkg) for C++ package management
 
  ![irobot_agent](https://github.com/guidebee/irobot/blob/master/docs/irobot_agent.png)
 
